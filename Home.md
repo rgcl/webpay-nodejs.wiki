@@ -14,7 +14,7 @@ En todos los casos puedes lucrar con ésta librería.
 
 Hay que ser último de ordinario para hacerlo, pero legalmente sí, puedes. Solo que debes *obligatoriamente* respetar la licencia.
 
-## Aquí, Transbank de nuevo, ¿Puedo usar tu librería para ahorrarme las HH de hacer otra, haciéndole cambios encima y luego distribuyendola como si fuese idea mía?
+## Aquí, Transbank de nuevo, ¿Puedo usar tu librería para ahorrarme las HH de hacer otra, haciéndole cambios encima y luego distribuyendola como si fuese idea mía? (Borrando tu autoría)
 
 No, porque entonces no estarías respetando la licencia.
 
